@@ -201,6 +201,13 @@ export const designCollections = [
   },
   {
     "slug": "verive",
+    "brief": "Verive is a self-initiated concept for an event discovery platform. It starts from a simple problem: there is no single place where people can find out what events are happening. Verive gives organizers a space to list their events and gives attendees one place to look. I designed the brand identity.",
+    "deliverables": [
+      "Logo design: icon, wordmark and combined versions",
+      "Colour palette",
+      "Iconography set",
+      "Typography system"
+    ],
     "title": "Verive",
     "kind": "",
     "cover": "/verive-01.webp",
