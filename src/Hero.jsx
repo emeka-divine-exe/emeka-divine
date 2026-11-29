@@ -42,7 +42,8 @@ export function TalkButton({ href = "#contact", icon, children = "Let’s Talk" 
 function Nav() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="fixed inset-x-0 bg-black top-0 z-50 grid grid-cols-[1fr_auto] items-center py-6 md:grid-cols-3 md:py-8">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-black/80 backdrop-blur-md">
+      <div className="relative mx-auto grid w-full max-w-[1440px] grid-cols-[1fr_auto] items-center px-5 py-4 md:grid-cols-3 md:px-12 md:py-5 lg:px-[78px]">
       <a href="#home" className="font-mono text-2xl font-bold text-acid">edx</a>
       <nav className="hidden justify-self-center gap-8 font-mono text-lg md:flex">
         {links.map(([t, h]) => (
@@ -66,7 +67,7 @@ function Nav() {
         <motion.div
           initial={{ opacity: 0, y: -8 }}
           animate={{ opacity: 1, y: 0 }}
-          className="absolute inset-x-0 top-full flex flex-col gap-5 rounded-2xl border border-white/15 bg-black/90 p-6 font-mono text-lg backdrop-blur md:hidden"
+          className="absolute inset-x-3 top-full mt-2 flex flex-col gap-5 rounded-2xl border border-white/15 bg-black/90 p-6 font-mono text-lg backdrop-blur md:hidden"
         >
           {links.map(([t, h]) => (
             <a key={t} href={h} onClick={() => setOpen(false)}>{t}</a>
@@ -74,6 +75,7 @@ function Nav() {
           <a href="#contact" onClick={() => setOpen(false)} className="font-bold text-acid">Let’s Talk</a>
         </motion.div>
       )}
+      </div>
     </header>
   );
 }
@@ -119,12 +121,12 @@ function Hero() {
   });
   const pad = "mx-auto w-full max-w-[1440px] px-5 md:px-12 lg:px-[78px]";
   return (
-    <section id="home" className="relative isolate flex min-h-svh flex-col overflow-x-clip bg-black">
+    <section id="home" className="relative flex min-h-svh flex-col overflow-x-clip bg-black">
       <motion.div
         initial={{ opacity: 0, scale: 1.04 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.2 }}
-        className="pointer-events-none relative order-2 -mx-[15%] w-[130%] shrink-0 sm:mx-auto sm:w-[520px] md:absolute md:right-0 md:bottom-0 md:order-none md:mx-0 md:w-[62%] lg:right-[3%] lg:w-[56%]"
+        className="pointer-events-none relative order-2 -mx-[15%] -mt-10 w-[130%] shrink-0 sm:mx-auto sm:w-[520px] md:absolute md:right-0 md:bottom-0 md:order-none md:mx-0 md:mt-0 md:w-[62%] lg:right-[3%] lg:w-[56%]"
       >
         <img
           src={portrait}
@@ -134,7 +136,7 @@ function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-black to-transparent" />
       </motion.div>
 
-      <div className={`${pad} relative z-10 order-1 flex flex-1 flex-col`}>
+      <div className={`${pad} relative z-10 order-1 flex flex-1 flex-col pt-20 md:pt-24`}>
         <Nav />
         <div className="flex flex-1 flex-col justify-center py-10">
           <h1 className="grid max-w-[22ch] font-mono text-[length:clamp(1.6rem,4vw,3.4rem)] leading-[1.3] font-bold">

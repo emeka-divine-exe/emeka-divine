@@ -88,10 +88,12 @@ export const devProjects = [
     "url": "https://divine-homes.netlify.app",
     "cover": null,
     "code": "",
-    "brief": "A website for Divine Homes, built with React and styled with Tailwind CSS.",
+    "brief": "A construction professional needed a website to present his services. Rather than a real estate site, he wanted a clear showcase of the work he does and an easy way for clients to reach him.",
     "deliverables": [
-      "Website built with React",
-      "Styled with Tailwind CSS",
+      "Construction services showcase",
+      "Book-a-call form",
+      "Dedicated projects page",
+      "Built with React and Tailwind CSS",
       "Deployed on Netlify"
     ],
     "tools": [
@@ -109,9 +111,10 @@ export const devProjects = [
     "url": "https://audio-pro.netlify.app",
     "cover": null,
     "code": "",
-    "brief": "A front-end recreation of a UI/UX concept I came across on TikTok. The build is still being refined.",
+    "brief": "A front-end recreation of a UI/UX concept by Marcelo Design X (MDX). I rebuilt the design in code, including its video hero section. The project is still being refined.",
     "deliverables": [
-      "Design recreated in HTML, CSS and JavaScript",
+      "Interface recreated from the original design",
+      "Video hero section",
       "Interface animations with Animate.css",
       "Deployed on Netlify"
     ],
@@ -129,10 +132,13 @@ export const devProjects = [
     "url": "https://taste-haven-restaurant.vercel.app",
     "cover": null,
     "code": "",
-    "brief": "A restaurant website built as a personal project.",
+    "brief": "A restaurant website built to demonstrate my Tailwind CSS skills, shortly after I started working with the framework.",
     "deliverables": [
-      "Restaurant website built with HTML, CSS and JavaScript",
-      "Styled with Tailwind CSS",
+      "Filterable menu with categories such as drinks and small chops",
+      "Special orders section",
+      "One-click ordering through email or WhatsApp with a pre-filled message",
+      "Table reservation form (front-end interface)",
+      "Customer reviews section",
       "Deployed on Vercel"
     ],
     "tools": [

@@ -41,6 +41,16 @@ export const designCollections = [
         "w": 1080,
         "h": 1350
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "A seven-day countdown campaign, 7 to 1, for It Is Enough, a series of programmes held in the last quarter of the year. I designed it as director of my church’s media team.",
+    "deliverables": [
+      "Seven countdown posters, 7 to 1",
+      "Consistent layout across the series",
+      "A distinct photo treatment for each day"
     ]
   },
   {
@@ -69,6 +79,15 @@ export const designCollections = [
         "w": 1024,
         "h": 1536
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "A birthday gift for my mentor, inspired by his wish list, which included wall frames. I designed three frames and one social post, and delivered them on his birthday.",
+    "deliverables": [
+      "Three wall-frame designs",
+      "One birthday social post"
     ]
   },
   {
@@ -87,6 +106,15 @@ export const designCollections = [
         "w": 1080,
         "h": 1080
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "FourBand is a digital agency I helped found with three other professionals: a software engineer, an SEO and content writer, and a senior developer. As the brand designer, I created its logo.",
+    "deliverables": [
+      "Logo design",
+      "Horizontal and stacked logo versions"
     ]
   },
   {
@@ -115,6 +143,17 @@ export const designCollections = [
         "w": 1080,
         "h": 1352
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "A logo for GDC Villa Hotel & Suites, a hotel preparing to open. After an earlier version, I redesigned the logo and presented it on real-world mockups.",
+    "deliverables": [
+      "Logo redesign",
+      "Stationery mockups: business cards and notebook",
+      "Hospitality mockups: keychain and door hanger",
+      "Merchandise mockups: mug and shopping bag"
     ]
   },
   {
@@ -132,7 +171,32 @@ export const designCollections = [
         "src": "/logos-08.webp",
         "w": 1080,
         "h": 1080
+      },
+      {
+        "src": "/sermon-01.webp",
+        "w": 1080,
+        "h": 1350
+      },
+      {
+        "src": "/services-02.webp",
+        "w": 1080,
+        "h": 1350
+      },
+      {
+        "src": "/services-03.webp",
+        "w": 736,
+        "h": 920
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "The ministry was still using an outdated logo, so I redesigned it for Divine Deliverance Healing Ministry. It now appears across the ministry’s flyers and sermon notes.",
+    "deliverables": [
+      "Logo redesign",
+      "Versions with and without lettering",
+      "Logo applied across service flyers and sermon notes"
     ]
   },
   {
@@ -161,6 +225,10 @@ export const designCollections = [
         "w": 1080,
         "h": 608
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
     ]
   },
   {
@@ -199,6 +267,16 @@ export const designCollections = [
         "w": 1080,
         "h": 1350
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "Flyers for weekly and special services, designed as part of my work leading my church’s media team.",
+    "deliverables": [
+      "Sunday service flyers",
+      "Midweek service flyers",
+      "Special programme flyers"
     ]
   },
   {
@@ -227,6 +305,15 @@ export const designCollections = [
         "w": 1080,
         "h": 1350
       }
+    ],
+    "tools": [
+      "Canva",
+      "ChatGPT"
+    ],
+    "brief": "Sermon note and blessing graphics for the church, part of the media team’s regular output.",
+    "deliverables": [
+      "Sermon note graphic",
+      "Three blessing quote posts"
     ]
   }
 ];
